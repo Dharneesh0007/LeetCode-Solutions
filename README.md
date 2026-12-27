@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0922-sort-array-by-parity-ii](https://github.com/Dharneesh0007/LeetCode-Solutions/tree/master/0922-sort-array-by-parity-ii) |
 | [0929-unique-email-addresses](https://github.com/Dharneesh0007/LeetCode-Solutions/tree/master/0929-unique-email-addresses) |
 | [0941-valid-mountain-array](https://github.com/Dharneesh0007/LeetCode-Solutions/tree/master/0941-valid-mountain-array) |
+| [0942-di-string-match](https://github.com/Dharneesh0007/LeetCode-Solutions/tree/master/0942-di-string-match) |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/Dharneesh0007/LeetCode-Solutions/tree/master/3940-limit-occurrences-in-sorted-array) |
 ## Two Pointers
 |  |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0832-flipping-an-image](https://github.com/Dharneesh0007/LeetCode-Solutions/tree/master/0832-flipping-an-image) |
 | [0905-sort-array-by-parity](https://github.com/Dharneesh0007/LeetCode-Solutions/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/Dharneesh0007/LeetCode-Solutions/tree/master/0922-sort-array-by-parity-ii) |
+| [0942-di-string-match](https://github.com/Dharneesh0007/LeetCode-Solutions/tree/master/0942-di-string-match) |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/Dharneesh0007/LeetCode-Solutions/tree/master/3940-limit-occurrences-in-sorted-array) |
 ## Binary Search
 |  |
@@ -152,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0819-most-common-word](https://github.com/Dharneesh0007/LeetCode-Solutions/tree/master/0819-most-common-word) |
 | [0821-shortest-distance-to-a-character](https://github.com/Dharneesh0007/LeetCode-Solutions/tree/master/0821-shortest-distance-to-a-character) |
 | [0929-unique-email-addresses](https://github.com/Dharneesh0007/LeetCode-Solutions/tree/master/0929-unique-email-addresses) |
+| [0942-di-string-match](https://github.com/Dharneesh0007/LeetCode-Solutions/tree/master/0942-di-string-match) |
 ## Sliding Window
 |  |
 | ------- |
@@ -209,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/Dharneesh0007/LeetCode-Solutions/tree/master/0561-array-partition) |
 | [0605-can-place-flowers](https://github.com/Dharneesh0007/LeetCode-Solutions/tree/master/0605-can-place-flowers) |
 | [0860-lemonade-change](https://github.com/Dharneesh0007/LeetCode-Solutions/tree/master/0860-lemonade-change) |
+| [0942-di-string-match](https://github.com/Dharneesh0007/LeetCode-Solutions/tree/master/0942-di-string-match) |
 ## Depth-First Search
 |  |
 | ------- |
